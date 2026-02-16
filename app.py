@@ -34,13 +34,17 @@ app.secret_key = 'sua_chave_secreta'
 
 # Disciplinas disponíveis para o professor
 DISCIPLINAS = [
-    'Matemática',
-    'Português',
-    'Ciências',
-    'Geografia',
-    'História',
-    'Artes',
-    'Inglês',
+    'Atividades 1º Período',
+    'Atividades 2º Período',
+    'Atividades 1º Ano',
+    'Atividades 2º Ano',
+    'Atividades 3º Ano',
+    'Atividades 4º Ano',
+    'Atividades 5º Ano',
+    'Classe especial A',
+    'Classe especial B',
+    'Classe especial C',
+    'Classe especial D',
     'Educação Física'
 ]
 
